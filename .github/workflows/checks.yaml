@@ -1,0 +1,31 @@
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
+      - run: uv run --locked --python 3.14 python -m pytest -q
+      - run: uv build --no-sources --python 3.14
+      - name: Verify independently installed CLI entry points
+        run: |
+          set -eu
+          for artifact in dist/*.whl dist/*.tar.gz; do
+            installation=$(mktemp -d)
+            uv venv --python 3.14 "$installation/venv"
+            uv pip install --python "$installation/venv/bin/python" "$artifact"
+            (cd "$installation" && "$installation/venv/bin/parsethon" list-tongues)
+          done

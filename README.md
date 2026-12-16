@@ -1,4 +1,13 @@
-# Parsethon 🐍🗣️
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/wispsy/parsethon/main/docs/assets/parsethon-avatar.png" width="75" alt="" /></td>
+    <td>
+      <h1>parsethon</h1>
+      <a href="https://pypi.org/project/parsethon/"><img src="https://img.shields.io/pypi/v/parsethon" alt="PyPI" /></a>
+      <a href="https://pypi.org/project/parsethon/"><img src="https://img.shields.io/pypi/pyversions/parsethon" alt="Supported Python versions" /></a>
+    </td>
+  </tr>
+</table>
 
 **Parsethon** is an extensible Python lexical parser, tokenization engine, and language translation system. Rather than creating a new programming language implementation, parsethon is a mechanism for expressing Python in multiple syntactic vocabularies while retaining Python's ecosystem and runtime.
 
