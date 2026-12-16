@@ -2,12 +2,19 @@
 name = "parsethon"
 version = "0.3.0"
 description = "Extensible Python Lexical Parser and Tongue Translation System"
+keywords = ["language-tooling", "python-syntax", "transpiler"]
 readme = "README.md"
 license = "MIT"
+license-files = ["LICENSE.md"]
 authors = [
     { name = "ellainng", email = "299958882+ellainng@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
+classifiers = [
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Compilers",
+]
 dependencies = [
     "expose-interface>=0.1.0",
 ]
@@ -22,8 +29,8 @@ Documentation = "https://github.com/wispsy/parsethon/tree/main/docs"
 parsethon = "parsethon.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.12.19,<0.14.0"]
-build-backend = "uv_build"
+requires = ["evok-build==0.2.0"]
+build-backend = "evok_build.backend"
 
 [dependency-groups]
 dev = [
