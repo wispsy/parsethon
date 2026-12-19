@@ -44,7 +44,7 @@ from parsethon.translator import (
     translate_to_python,
 )
 
-__version__ = "0.3.0"
+__version__ = "0.3.1"
 __all__ = [
     "LexicalToken",
     "SourcePosition",

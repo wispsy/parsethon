@@ -3,8 +3,9 @@
     <td><img src="https://raw.githubusercontent.com/wispsy/parsethon/main/docs/assets/parsethon-avatar.png" width="75" alt="" /></td>
     <td>
       <h1>parsethon</h1>
-      <a href="https://pypi.org/project/parsethon/"><img src="https://img.shields.io/pypi/v/parsethon" alt="PyPI" /></a>
-      <a href="https://pypi.org/project/parsethon/"><img src="https://img.shields.io/pypi/pyversions/parsethon" alt="Supported Python versions" /></a>
+      <a href="https://github.com/wispsy/parsethon/actions/workflows/checks.yaml"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-private-blue" alt="CI 🍑 | private" /></a>
+      <a href="https://pypi.org/project/parsethon/"><img src="https://img.shields.io/pypi/v/parsethon" alt="pypi | version" /></a>
+      <a href="#quickstart"><img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="python | 3.14+" /></a>
     </td>
   </tr>
 </table>
@@ -37,6 +38,9 @@ pip install parsethon
 ---
 
 ## Quickstart
+
+In a compatible [Evok](https://github.com/wispsy/evok) project, run
+`ev add parsethon` followed by `ev install`.
 
 ### 1. Command Line Interface (powered by `expose-interface`)
 
@@ -201,10 +205,10 @@ print(calculator.factorial(5))  # 120
 
 ## Architecture & Documentation
 
-- [Implementation Plan](docs/IMPLEMENTATION_PLAN.md)
-- [Tongue Authoring Guide](docs/TONGUE_AUTHORING_GUIDE.md)
-- [Architecture Deep Dive](docs/ARCHITECTURE.md)
-- [CLI Reference](docs/CLI_REFERENCE.md)
+- [Implementation Plan](https://github.com/wispsy/parsethon/blob/main/docs/IMPLEMENTATION_PLAN.md)
+- [Tongue Authoring Guide](https://github.com/wispsy/parsethon/blob/main/docs/TONGUE_AUTHORING_GUIDE.md)
+- [Architecture Deep Dive](https://github.com/wispsy/parsethon/blob/main/docs/ARCHITECTURE.md)
+- [CLI Reference](https://github.com/wispsy/parsethon/blob/main/docs/CLI_REFERENCE.md)
 
 ---
 
